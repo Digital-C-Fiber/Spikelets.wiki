@@ -1,8 +1,8 @@
 * Install Anaconda, which includes Python and Jupyter Notebook: follow this installation guide: https://docs.anaconda.com/anaconda/install/windows/
 * download code from Github:
-  1. click on "Code" in the toolbar above
-  2. click on the green button "Code"
-  3. Click on "Download ZIP"
+1. click on "Code" in the toolbar above
+2. click on the green button "Code"
+3. Click on "Download ZIP"
 ![Anleitung6](https://github.com/user-attachments/assets/1e734f8c-4e29-478c-a315-948d7d62903e)
 * unpack ZIP files in some folder 
 * install necessary Python packages: 
