@@ -21,5 +21,5 @@ Spikelets:
 * shows spike regularity in comparison to spike length
 
 Metric Comparison
-*different parameters are compared over multiple files
-*480/(Number of Spikes -1); Fano Factor; Frequency Maximum, ISI Difference, ISI Maximum, ISI Mean, ISI Median, ISI Minimum, ISI Skewtest, ISI Standard, ISI Variance, Number of Spikes, RMSSD
+* different parameters are compared over multiple files
+* 480/(Number of Spikes -1); Fano Factor; Frequency Maximum, ISI Difference, ISI Maximum, ISI Mean, ISI Median, ISI Minimum, ISI Skewtest, ISI Standard, ISI Variance, Number of Spikes, RMSSD
