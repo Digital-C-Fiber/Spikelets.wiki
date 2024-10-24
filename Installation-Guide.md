@@ -1,7 +1,3 @@
-Welcome to the Spikelets wiki!
-
-Installation Guide 
-
 * Install Anaconda, which includes Python and Jupyter Notebook: follow this installation guide: https://docs.anaconda.com/anaconda/install/windows/
 * download code from Github
 * install necessary Python packages: 
