@@ -1,5 +1,5 @@
-* open Jupyter Notebook and navigate to folder that contains your code, see above
-* open new notebook, see above
+* open Jupyter Notebook and navigate to folder that contains your code, for more details see in "Installation Guide"
+* open new notebook, for more details see in "Installation Guide"
 * type the following in the command line. You need to adjust the path and the filename of the file you want to analyze as well as the plot title
 * import Spikelets 
 Spikelets.analyseSingleFiles("PATH/Filename.txt", "Plot Title")
